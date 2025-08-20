@@ -19,6 +19,7 @@ export default function App() {
     const [loading, setLoading] = useState(false);
 
     const apiUrl = import.meta.env.VITE_API_URL;
+    console.log(apiUrl)
 
     // Fetch users
     useEffect(() => {
